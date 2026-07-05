@@ -1,0 +1,22 @@
+# Virtual environment
+.venv-photos/
+.venv/
+venv/
+
+# Generated output (contains personal location data)
+location_timeline_*.txt
+
+# Personal scratch / working files
+DEF.txt
+manual.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Editor / OS
+.claude/
+.vscode/
+.idea/
+.DS_Store
